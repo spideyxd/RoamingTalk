@@ -45,7 +45,7 @@ export default function HomeScreen() {
   const openEntry = (entry: CatalogEntry) => router.push(hrefForSitePath(entry.path));
 
   return (
-    <Screen largeTitle="eSIM Rules" largeSubtitle="What a country’s rules do to your phone — dated, sourced, per country.">
+    <Screen largeTitle="RoamingTalk" largeSubtitle="What a country’s rules do to your phone — dated, sourced, per country.">
       <Pressable
         accessibilityRole="search"
         accessibilityLabel="Find a country"

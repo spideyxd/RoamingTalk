@@ -1,6 +1,6 @@
-# eSIM Rules — mobile app
+# RoamingTalk — mobile app
 
-Native iOS and Android app for [esimrules.com](https://esimrules.com): per-country eSIM rules,
+Native iOS and Android app built on the content and checkout of [esimrules.com](https://esimrules.com): per-country eSIM rules,
 plans and checkout, device compatibility, and the site's three tools. Built with Expo (SDK 58),
 Expo Router, TypeScript (strict), TanStack Query, Zustand, Zod and Expo SQLite.
 

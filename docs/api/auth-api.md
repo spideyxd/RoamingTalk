@@ -9,7 +9,7 @@ Base URL: `EXPO_PUBLIC_APP_API_URL` (default `https://esimrules.com/api/v1`).
 ## Security requirements
 
 - HTTPS only. Passwords hashed with Argon2id (or bcrypt cost ≥ 12). Never logged.
-- Access token: short-lived JWT (≤ 15 min), audience `esimrules-app`, sent as `Authorization: Bearer`.
+- Access token: short-lived JWT (≤ 15 min), audience `roamingtalk-app`, sent as `Authorization: Bearer`.
 - Refresh token: opaque, random ≥ 256 bits, stored hashed server-side, **rotated on every refresh**;
   re-use of a rotated token revokes the whole token family.
 - The app stores tokens only in the OS keychain/keystore (Expo SecureStore).

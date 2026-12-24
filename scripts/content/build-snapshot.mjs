@@ -29,7 +29,7 @@ async function fetchResponse(url, accept) {
   for (let attempt = 1; ; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { Accept: accept, 'User-Agent': 'esimrules-app-snapshot/1.0' },
+        headers: { Accept: accept, 'User-Agent': 'roamingtalk-app-snapshot/1.0' },
       });
       if (res.status === 404) return null;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);

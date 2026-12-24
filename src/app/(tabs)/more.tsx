@@ -117,7 +117,7 @@ export default function MoreScreen() {
         />
       </Card>
 
-      <SectionHeader title="About eSIM Rules" />
+      <SectionHeader title="About RoamingTalk" />
       <ItemList items={ABOUT} />
 
       <Button
